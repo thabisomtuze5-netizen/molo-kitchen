@@ -990,4 +990,18 @@ function sendWhatsApp(message) {
 
 }
 
-</script></body></html>
+</script>
+
+<script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
+<script>
+const MOLO_SUPABASE_URL = "https://vmqwjxrkwnmztharfdnp.supabase.co";
+const MOLO_SUPABASE_KEY = "sb_publishable_IjeCJzYpaYZkKTp-MRvqqg_EooefrCW";
+
+const moloSupabase = window.supabase.createClient(
+    MOLO_SUPABASE_URL,
+    MOLO_SUPABASE_KEY
+);
+</script>
+
+</body>
+</html>
